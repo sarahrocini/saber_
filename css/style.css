@@ -1,0 +1,680 @@
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
+
+:root {
+    --bordo: #6D1F2A;
+    --bordo-medio: #8C2F39;
+    --bege: #F5EBDD;
+    --bege-medio: #E8D8C3;
+    --azul: #1D3557;
+    --azul-medio: #457B9D;
+    --branco: #FFFDFB;
+    --texto: #3E2A26;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--branco);
+    color: var(--texto);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.25;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button, a, summary {
+    transition: 0.3s ease;
+}
+
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--azul-medio);
+    outline-offset: 4px;
+}
+
+
+/* ==============================
+   CABEÇALHO
+============================== */
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    padding: 20px 7%;
+    background-color: var(--bege);
+
+    border-bottom: 1px solid var(--bege-medio);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    color: var(--bordo);
+    font-size: 23px;
+    line-height: 1.1;
+}
+
+.logo h1 span {
+    display: block;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.menu a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--texto);
+}
+
+.menu a:hover {
+    color: var(--bordo-medio);
+}
+
+
+/* ==============================
+   BANNER PRINCIPAL
+============================== */
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 500px;
+    padding: 60px 7%;
+    gap: 50px;
+
+    background: linear-gradient(
+        120deg,
+        #F5EBDD,
+        #F6DFD4
+    );
+
+    overflow: hidden;
+}
+
+.banner-texto {
+    flex: 1;
+    max-width: 570px;
+}
+
+.subtitulo {
+    color: var(--bordo-medio);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.banner h2 {
+    margin: 20px 0;
+    font-size: clamp(36px, 4.5vw, 62px);
+    color: var(--texto);
+}
+
+.banner h2 span {
+    color: var(--bordo);
+    font-style: italic;
+}
+
+.banner-texto p {
+    max-width: 450px;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.botao-principal {
+    display: inline-block;
+    background-color: var(--bordo);
+    color: white;
+
+    padding: 13px 25px;
+    border-radius: 30px;
+
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.botao-principal:hover {
+    background-color: var(--bordo-medio);
+    transform: translateY(-3px);
+}
+
+.banner-imagem {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-imagem img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+
+/* ==============================
+   TÍTULOS DAS SEÇÕES
+============================== */
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo-secao span {
+    color: var(--bordo-medio);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.titulo-secao h2 {
+    font-size: clamp(28px, 3vw, 38px);
+    margin: 10px 0;
+}
+
+.titulo-secao p {
+    color: #71615C;
+    font-size: 15px;
+}
+
+
+/* ==============================
+   DISCIPLINAS
+============================== */
+
+.disciplinas {
+    padding: 70px 7%;
+    background-color: var(--branco);
+}
+
+.disciplinas-cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card-disciplina {
+    flex: 1;
+    min-height: 250px;
+
+    display: flex;
+    align-items: flex-end;
+
+    padding: 30px;
+    border-radius: 16px;
+
+    color: white;
+    overflow: hidden;
+
+    background-size: cover;
+    background-position: center;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card-disciplina:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 12px 25px #00000025;
+}
+
+/* CARD HISTÓRIA */
+
+.historia {
+    background-image:
+        linear-gradient(
+            90deg,
+            #6D1F2AF2,
+            #6D1F2A77
+        ),
+        url('../imagens/historia.png');
+
+    background-color: var(--bordo);
+}
+
+/* CARD FÍSICA */
+
+.fisica {
+    background-image:
+        linear-gradient(
+            90deg,
+            #1D3557F2,
+            #1D355777
+        ),
+        url('../imagens/fisica.png');
+
+    background-color: var(--azul);
+}
+
+.card-conteudo {
+    max-width: 290px;
+}
+
+.card-conteudo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.card-conteudo h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.card-conteudo p {
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.card-conteudo a {
+    display: inline-block;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.card-conteudo a:hover {
+    transform: translateX(5px);
+}
+
+
+/* ==============================
+   SOBRE O PORTAL
+============================== */
+
+.sobre-portal {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    padding: 85px 7%;
+    background-color: var(--bege);
+}
+
+.sobre-imagem {
+    flex: 1;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.sobre-texto {
+    flex: 1;
+}
+
+.sobre-texto span,
+.carreiras-texto span,
+.quiz-conteudo > span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--bordo-medio);
+}
+
+.sobre-texto h2 {
+    margin: 15px 0 25px;
+    font-size: clamp(28px, 3vw, 40px);
+    color: var(--bordo);
+}
+
+.sobre-texto p {
+    margin-bottom: 17px;
+    font-size: 15px;
+}
+
+.botao-secundario {
+    display: inline-block;
+    margin-top: 15px;
+
+    padding: 12px 24px;
+    border: 2px solid var(--bordo);
+    border-radius: 30px;
+
+    color: var(--bordo);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.botao-secundario:hover {
+    background-color: var(--bordo);
+    color: white;
+}
+
+
+/* ==============================
+   DESTAQUES
+============================== */
+
+.destaques {
+    padding: 80px 7%;
+}
+
+.destaques-cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card-destaque {
+    flex: 1;
+
+    background-color: var(--bege);
+    padding: 30px;
+    border-radius: 15px;
+
+    transition: 0.3s ease;
+}
+
+.card-destaque:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px #00000012;
+}
+
+.icone-destaque {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.card-destaque h3 {
+    color: var(--bordo);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.card-destaque p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.card-destaque a {
+    color: var(--bordo);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.card-destaque a:hover {
+    color: var(--bordo-medio);
+}
+
+
+/* ==============================
+   NOTÍCIAS
+============================== */
+
+.noticias {
+    padding: 80px 7%;
+    background-color: #F9F4ED;
+}
+
+.noticias-cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card-noticia {
+    flex: 1;
+    min-width: 0;
+
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px #0000000D;
+    transition: 0.3s ease;
+}
+
+.card-noticia:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #0000001A;
+}
+
+.card-noticia > img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.noticia-texto {
+    padding: 25px;
+}
+
+.categoria-historia,
+.categoria-fisica {
+    display: inline-block;
+
+    padding: 5px 12px;
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.categoria-historia {
+    color: var(--bordo);
+    background-color: #F0DADD;
+}
+
+.categoria-fisica {
+    color: var(--azul);
+    background-color: #DCE8F3;
+}
+
+.noticia-texto h3 {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.noticia-texto p {
+    font-size: 14px;
+    color: #71615C;
+    margin-bottom: 20px;
+}
+
+.noticia-texto a {
+    color: var(--bordo);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.noticia-texto a:hover {
+    color: var(--bordo-medio);
+}
+
+
+/* ==============================
+   VÍDEOS
+============================== */
+
+.videos {
+    padding: 80px 7%;
+}
+
+.videos-cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card-video {
+    flex: 1;
+    min-width: 0;
+}
+
+.card-video video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    background-color: var(--azul);
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.card-video h3 {
+    margin: 18px 0 10px;
+    font-size: 21px;
+    color: var(--bordo);
+}
+
+.card-video p {
+    font-size: 14px;
+    color: #71615C;
+}
+
+
+
+/* ==============================
+   CARREIRAS
+============================== */
+
+.carreiras {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    padding: 85px 7%;
+    background-color: var(--bege);
+}
+
+.carreiras-texto {
+    flex: 1;
+}
+
+.carreiras-texto h2 {
+    margin: 15px 0 25px;
+    font-size: clamp(28px, 3vw, 40px);
+    color: var(--bordo);
+}
+
+.carreiras-texto p {
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.carreiras-imagem {
+    flex: 1;
+}
+
+.carreiras-imagem img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+
+/* ==============================
+   RODAPÉ
+============================== */
+
+.rodape {
+    background-color: #421C24;
+    color: white;
+    padding: 60px 7% 25px;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+
+    margin-bottom: 45px;
+}
+
+.rodape-sobre {
+    max-width: 300px;
+}
+
+.rodape-sobre h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.rodape-sobre p {
+    font-size: 14px;
+    color: #E8D8C3;
+}
+
+.rodape-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rodape-links h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.rodape-links a {
+    color: #E8D8C3;
+    font-size: 14px;
+}
+
+.rodape-links a:hover {
+    color: white;
+    transform: translateX(3px);
+}
+
+.rodape hr {
+    border: none;
+    border-top: 1px solid #FFFFFF30;
+    margin-bottom: 25px;
+}
+
+.copyright {
+    font-size: 13px;
+    text-align: center;
+    color: #E8D8C3;
+}
+
+
